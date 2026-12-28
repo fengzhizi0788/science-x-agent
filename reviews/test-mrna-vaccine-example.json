@@ -1,0 +1,9 @@
+{
+  "reviewer": "Example Reviewer",
+  "status": "pass",
+  "claims_checked": ["temporary recipe card analogy"],
+  "concerns": ["A recipe card analogy can be misunderstood as a permanent cellular program, but 'temporary' and 'broken down' reduce that risk."],
+  "required_changes": [],
+  "optional_changes": [],
+  "sources": ["sources/test-mrna-vaccine.json"]
+}

@@ -1,0 +1,8 @@
+{
+  "reviewer": "Natural Voice Reviewer",
+  "execution": "native_subagent",
+  "status": "revise",
+  "required_changes": [],
+  "material_blocker": false,
+  "observation": "The prose is professional and accessible, but repeated 'not X, but Y' contrasts and 'First/Second/Third' phrasing feel slightly formulaic. Missing personal samples did not block the review."
+}

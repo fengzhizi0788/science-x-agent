@@ -1,0 +1,15 @@
+{
+  "reviewer": "Meta Reviewer",
+  "execution": "main_agent_coordinator",
+  "status": "revise",
+  "mandatory_changes": [
+    "Keep the Moderna phase 3 trial in the source ledger.",
+    "Clarify that the antigen is non-infectious and that formulation cues contribute to immune activation/presentation.",
+    "Split and simplify the densest clinical-evidence paragraph."
+  ],
+  "optional_changes": [
+    "Reduce repeated contrast constructions and numbered summary phrasing."
+  ],
+  "publication_blockers": ["The test artifact is test_only; no publication is permitted."],
+  "decision": "Revise before any human approval."
+}

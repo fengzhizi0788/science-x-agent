@@ -1,0 +1,9 @@
+{
+  "reviewer": "X Editor",
+  "status": "pass",
+  "claims_checked": ["opening, length, rhythm, and absence of clickbait"],
+  "concerns": [],
+  "required_changes": [],
+  "optional_changes": [],
+  "sources": ["sources/test-mrna-vaccine.json"]
+}

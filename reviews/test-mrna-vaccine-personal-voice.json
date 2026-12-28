@@ -1,0 +1,9 @@
+{
+  "reviewer": "Personal Voice Reviewer",
+  "status": "pass",
+  "claims_checked": ["directness, conversational tone, no invented personal perspective"],
+  "concerns": ["No user-authored writing samples were available, so this is a provisional voice review."],
+  "required_changes": [],
+  "optional_changes": ["Re-run after the user adds writing samples."],
+  "sources": ["personal_style/writing_preferences.md"]
+}

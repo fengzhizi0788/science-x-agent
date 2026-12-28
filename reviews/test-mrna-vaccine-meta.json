@@ -1,0 +1,11 @@
+{
+  "reviewer": "Meta Reviewer",
+  "status": "pass",
+  "mandatory_changes": [],
+  "optional_changes": [
+    "Keep the distinction between mechanism and clinical efficacy explicit if efficacy is mentioned in a future version.",
+    "Revisit personal voice after user-provided samples are added."
+  ],
+  "publication_blockers": [],
+  "decision": "Ready for human approval, but this test must not be published."
+}

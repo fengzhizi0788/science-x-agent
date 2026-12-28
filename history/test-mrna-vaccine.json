@@ -1,0 +1,7 @@
+[
+  {"event": "research", "actor": "Research Agent", "artifact": "sources/test-mrna-vaccine.json", "decision": "sources recorded"},
+  {"event": "draft", "actor": "Writer Agent", "artifact": "drafts/test-mrna-vaccine-revision-0.json", "decision": "initial bilingual draft"},
+  {"event": "review", "actor": "Critic Agent", "artifact": "reviews/test-mrna-vaccine-*.json", "decision": "all specialist reviews pass"},
+  {"event": "meta_review", "actor": "Meta Reviewer", "artifact": "reviews/test-mrna-vaccine-meta.json", "decision": "ready for human approval; publication blocked by test-only status"},
+  {"event": "publication", "actor": "Publishing Agent", "artifact": null, "decision": "not attempted"}
+]

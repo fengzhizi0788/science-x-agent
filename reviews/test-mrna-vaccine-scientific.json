@@ -1,0 +1,16 @@
+{
+  "reviewer": "Scientific Reviewer",
+  "status": "pass",
+  "claims_checked": [
+    "mRNA is read by ribosomes in the cytoplasm",
+    "the vaccine antigen trains an immune response",
+    "mRNA is broken down after use",
+    "mRNA vaccines do not need to enter the nucleus to work"
+  ],
+  "concerns": [
+    "The phrase 'harmless piece' is appropriate for this public explanation but should not imply zero possible vaccine risk; it refers to the antigen fragment, not the complete safety profile of vaccination."
+  ],
+  "required_changes": [],
+  "optional_changes": ["If discussing clinical outcomes, cite a trial separately rather than implying this mechanism proves efficacy."],
+  "sources": ["sources/test-mrna-vaccine.json"]
+}

@@ -1,0 +1,8 @@
+{
+  "reviewer": "Public Reader",
+  "execution": "native_subagent",
+  "status": "revise",
+  "required_changes": ["Split the dense clinical-evidence section and define clinical outcomes in plain language."],
+  "material_blocker": false,
+  "observation": "Both articles are understandable overall, but the evidence and regulatory paragraphs are dense for non-specialists."
+}

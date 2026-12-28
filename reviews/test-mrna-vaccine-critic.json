@@ -1,0 +1,14 @@
+{
+  "reviewer": "Critic Agent",
+  "status": "pass",
+  "independent_review_artifacts": [
+    "reviews/test-mrna-vaccine-scientific.json",
+    "reviews/test-mrna-vaccine-example.json",
+    "reviews/test-mrna-vaccine-public-reader.json",
+    "reviews/test-mrna-vaccine-x-editor.json",
+    "reviews/test-mrna-vaccine-personal-voice.json"
+  ],
+  "material_blockers": [],
+  "disagreements": [],
+  "forwarded_to_meta_reviewer": true
+}

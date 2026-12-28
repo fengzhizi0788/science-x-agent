@@ -1,0 +1,16 @@
+{
+  "test": "mRNA vaccines and DNA",
+  "artifact": "drafts/test-mrna-vaccine-final.json",
+  "target_account": "@example",
+  "english_weight": 278,
+  "chinese_weight": 186,
+  "unresolved_scientific_concerns": [
+    "The mechanism explanation is not a complete statement about the safety profile of vaccination.",
+    "Personal voice review is provisional because no user-authored samples have been supplied."
+  ],
+  "review_status": "pass",
+  "approval_status": "not_requested_test_only",
+  "publication_attempted": false,
+  "compose_link_generated": false,
+  "result": "content and review gates passed; publication gate correctly blocked the test-only artifact"
+}

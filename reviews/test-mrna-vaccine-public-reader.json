@@ -1,0 +1,9 @@
+{
+  "reviewer": "Public Reader",
+  "status": "pass",
+  "claims_checked": ["problem, mechanism, and significance are understandable without specialist training"],
+  "concerns": ["Ribosome is used without definition, but the surrounding sentence makes its role clear."],
+  "required_changes": [],
+  "optional_changes": ["Replace 'antigen' only if that term is added later."],
+  "sources": ["sources/test-mrna-vaccine.json"]
+}

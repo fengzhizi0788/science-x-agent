@@ -1,0 +1,8 @@
+{
+  "reviewer": "Example Reviewer",
+  "execution": "native_subagent",
+  "status": "revise",
+  "required_changes": ["Replace or qualify 'safe target' with more precise wording such as 'non-infectious target'; explain that formulation cues help activate and present the antigen."],
+  "material_blocker": false,
+  "observation": "The fire-drill analogy is broadly accurate and useful."
+}

@@ -1,0 +1,16 @@
+{
+  "topic": "How mRNA vaccines train immunity without changing DNA",
+  "target_account": "@example",
+  "revision_round": 1,
+  "test_only": true,
+  "english": "How can an mRNA vaccine train immunity without changing DNA? Think of mRNA as a temporary recipe: ribosomes read it in the cell's cytoplasm and make a viral protein fragment. The immune system learns it; the mRNA is then broken down. No gene editing—just temporary instructions.",
+  "chinese": "mRNA疫苗如何训练免疫系统，却不改变DNA？把mRNA想成临时食谱：细胞质里的核糖体读它，做出一小段病毒蛋白。免疫系统学会识别后，mRNA很快被分解。它不进入储存DNA的细胞核。关键是临时指令，不是基因编辑。",
+  "sources": [
+    {"title": "COVID-19 Vaccine Basics: How They Work", "url": "https://www.cdc.gov/covid/vaccines/how-they-work.html", "source_type": "first_party", "supports": "Mechanism and nucleus/DNA distinction."},
+    {"title": "What are mRNA vaccines and how do they work?", "url": "https://medlineplus.gov/genetics/understanding/therapy/mrnavaccines/", "source_type": "first_party", "supports": "mRNA use and breakdown."},
+    {"title": "Safety and Efficacy of the BNT162b2 mRNA Covid-19 Vaccine", "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2034577", "source_type": "original_research", "supports": "Original randomized clinical trial context."}
+  ],
+  "unresolved_material_error": false,
+  "review_gate": {"scientific": "pass", "example": "pass", "public_reader": "pass", "x_editor": "pass", "personal_voice": "pass", "meta": "pass"},
+  "approval_status": "pending"
+}

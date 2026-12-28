@@ -1,0 +1,32 @@
+{
+  "test": "How mRNA vaccines teach the immune system",
+  "artifact": "drafts/test-five-minute-mrna-final.json",
+  "target_account": "@example",
+  "english_word_count": 990,
+  "chinese_character_count": 1575,
+  "english_estimated_reading_minutes": 4.95,
+  "chinese_estimated_reading_minutes": 5.25,
+  "promo_english_weight": 260,
+  "promo_chinese_weight": 136,
+  "reviewers": {
+    "scientific": {"execution": "native_subagent", "status": "revise", "material_blocker": false},
+    "example": {"execution": "native_subagent", "status": "revise", "material_blocker": false},
+    "public_reader": {"execution": "native_subagent", "status": "revise", "material_blocker": false},
+    "x_editor": {"execution": "native_subagent", "status": "revise", "material_blocker": false},
+    "natural_voice": {"execution": "native_subagent", "status": "revise", "material_blocker": false},
+    "meta": {"execution": "main_agent_coordinator", "status": "revise", "material_blocker": false}
+  },
+  "validation": {
+    "length_guidance": "within approximately five-minute targets; advisory only",
+    "promotional_limits": "pass",
+    "source_metadata": "pass",
+    "publication_gate": "blocked_by_test_only"
+  },
+  "publication_attempted": false,
+  "compose_link_generated": false,
+  "remaining_limitations": [
+    "The test artifact needs the reviewer-requested precision/readability revision before approval.",
+    "X long-post and Article eligibility must be checked on the target account at publication time.",
+    "Current project-local skills are explicit-read resources rather than globally auto-discovered Codex skills."
+  ]
+}

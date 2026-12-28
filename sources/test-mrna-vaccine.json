@@ -1,0 +1,26 @@
+[
+  {
+    "title": "COVID-19 Vaccine Basics: How They Work",
+    "url": "https://www.cdc.gov/covid/vaccines/how-they-work.html",
+    "source_type": "first_party",
+    "supports": "mRNA vaccines use cellular machinery to make an antigen; the mRNA does not enter the nucleus where DNA is located."
+  },
+  {
+    "title": "What are mRNA vaccines and how do they work?",
+    "url": "https://medlineplus.gov/genetics/understanding/therapy/mrnavaccines/",
+    "source_type": "first_party",
+    "supports": "Cells use the mRNA to make a protein, then break down the mRNA; it does not alter DNA."
+  },
+  {
+    "title": "Safety and Efficacy of the BNT162b2 mRNA Covid-19 Vaccine",
+    "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2034577",
+    "source_type": "original_research",
+    "supports": "A randomized, placebo-controlled phase 2/3 clinical trial evaluated safety and efficacy of an mRNA vaccine."
+  },
+  {
+    "title": "Efficacy and Safety of the mRNA-1273 SARS-CoV-2 Vaccine",
+    "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2035389",
+    "source_type": "original_research",
+    "supports": "An original phase 3 clinical trial evaluated a second mRNA vaccine and supports the article's platform-specific evidence context."
+  }
+]
